@@ -1,0 +1,17 @@
+Email_CRM_Marketing.Report/
+Email_CRM_Marketing.SemanticModel/
+
+*.pbip
+
+# Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+extracted_data/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
